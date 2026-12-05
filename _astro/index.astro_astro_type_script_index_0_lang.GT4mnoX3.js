@@ -1,0 +1,1 @@
+import"./figures.DrssxcGc.js";matchMedia(`(prefers-reduced-motion: reduce)`).matches&&document.querySelectorAll(`.hero-art`).forEach(e=>{e.setCurrentTime(10),e.pauseAnimations()});
